@@ -1,5 +1,5 @@
 ## Any zip enumerate[s] all
-Səhifə any(), all(), enumerate(), zip() daxili funksiyaları haqqındadır.
+Səhifə any(), all(), enumerate(), zip() daxili funksiyaları haqqındadır. Nümunələr Python 3.4, Linux mühitində test edilmişdir.
 
 ### Any()
 any() daxili funksiyası arqumentdə verilmiş, iterasiya olunan obyektin elementlərindən biri məntiqi doğru olduğu halda doğru qaytarır. Əksər hallarda iterasiya olunan obyektin elementlərinin ən azından birinin verilmiş şərtə uyğunluğunu yoxlamaq üçün istifadə olunur. Məsələn:
@@ -83,4 +83,4 @@ for ad, vezife, mevacib in zip(adlar, vezifeler, mevacibler):
 # Adı: Vəli, vəzifəsi: həkim, məvacibi: 120
 # Adı: Pirvəli, vəzifəsi: təsərrüfat işçisi, məvacibi: 160
 ```
-Dinamikliyə "qurban" verilmiş C sürətinə bir addım daha yaxınlaşmaq üçün daxili optimizasiyalı yollardan istifadə etməyib axına qarşı üzmək lazım deyil. Ümidvaram ki yararlı olacaqdır. Uğurlar !!!
+Dinamikliyə "qurban" verilmiş C sürətinə bir addım daha yaxınlaşmaq üçün daxili optimizasiyalı yollardan istifadə etməyib axına qarşı üzmək lazım deyil. Ümidvaram ki yararlı olacaqdır. Uğurlar.
