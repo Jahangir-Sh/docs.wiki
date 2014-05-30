@@ -1,4 +1,4 @@
-## Bir neçə Python daxili funksiyası haqqında
+## Any zip enumerate[s] all
 Səhifə any(), all(), enumerate(), zip() daxili funksiyaları haqqındadır.
 
 ### Any()
