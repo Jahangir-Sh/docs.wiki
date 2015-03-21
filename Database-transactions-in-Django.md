@@ -23,7 +23,7 @@ DATABASES = {
 
 Bu halda bütün sorğular tranzaksiya başladacaq, `view`da heç bir xəta baş verməzsə dəyişikliklər tətbiq ediləcəkdir.
 
-Bu halda hər hansı `view`da soruğunu birbaşa (tranzaksiyadan xaric) icra olunması lazım olarsa aşağıdakı kimi etmək lazımdır.
+Bu halda hər hansı `view`da soruğunu birbaşa (tranzaksiyadan xaric) icra olunması lazım olarsa onu `transaction` modulundakı `non_atomic_requests` dekoratoru ilə nişanlamaq lazımdır.
 ```py
 from django.db import transaction
 from django.http import HttpResponse
@@ -35,7 +35,7 @@ def test_view(request):
 ```
 
 ##### Bir neçə sorğunun tranzaksiya dəstəyi
-Yalnız bir neçə sorğunun tranzaksiya daxilində icra olunmasını aşağıdakı kimi etmək lazımdır.
+Yalnız bir neçə sorğunun tranzaksiya daxilində icra olunması üçün uyğun `view`ları `transaction` modulundakı `atomic` dekoratoru ilə nişanlamaq lazımdır.
 ```py
 from django.db import transaction
 from django.http import HttpResponse
@@ -46,7 +46,7 @@ def test_view(request):
     return HttpResponse("Transaksiyali")
 ```
 
-Əgər CBV istifadə edilirsə sinfin uyğun metodunu yuxarıdakı dekorator ilə nişanlamaq lazımdır.
+Əgər CBV istifadə edilirsə sinfin uyğun metodunu `atomic` dekoratoru ilə nişanlamaq lazımdır.
 ```py
 from django.db import transaction
 from django.http import HttpResponse
